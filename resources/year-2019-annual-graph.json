@@ -1,10 +1,10 @@
 {
   "schema": "alpha60.results-annual-graph/1",
   "year": 2019,
-  "source_revision": "350a8fa8dd688b8853aff54af46cdc7da2af003b",
-  "input_sha256": "d8fe5bb5f3c8752d72571909bb9a8f193eb3e26f4ec0d352c2f171ef5bdb61fa",
+  "source_revision": "f7f8ae5512ad777cae71f254299f4685117ed3af",
+  "input_sha256": "9a84cc786525794ef065afef64bbb311e57996e52ceb3d7559790f2ff1e467b4",
   "generator_sha256": {
-    "annual_results_graph.py": "0c1b0be8659eda7fceea29e874837b787450e73d7eccec21a7828ad768d431dd",
+    "annual_results_graph.py": "1b81f19dea87695ead8505018a1bd4b1ba4448bad286d31a200fef52d4c62454",
     "annual-results-graph.css": "59cbd0ba33e69c837dcb195687e07ba02179141d1a1b0a6cdef1f864a34cd410",
     "izzi-weekly-graphs.cc": "76961484afed099c8a000b5ace64216c379e751d6a57b540566ba4a5f6ab433c",
     "izzi_weekly_graphs.py": "4030c1ee49453db8084345055443e2f3004bea2f6cf6ce7a5400b969da5e9a73",
@@ -41,7 +41,7 @@
       40000000
     ]
   },
-  "observations": 354,
+  "observations": 367,
   "coverage": {
     "bachelors-23-and-01": {
       "audit": "docs/itemized/bachelors-23-and-01-sample-cache-audit.html",
@@ -413,6 +413,50 @@
       "weeks": 1,
       "first_week": 35,
       "last_week": 35
+    },
+    "maniac-01": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2018/docs/itemized/maniac-01-sample-cache-audit.html",
+      "title": "Maniac",
+      "weeks": 1,
+      "first_week": 1,
+      "last_week": 1
+    },
+    "marvelous-mrs-maisel-02": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2018/docs/itemized/marvelous-mrs-maisel-02-sample-cache-audit.html",
+      "title": "Marvelous Mrs. Maisel",
+      "weeks": 6,
+      "first_week": 1,
+      "last_week": 6
+    },
+    "narcos-mexico-01": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2018/docs/itemized/narcos-mexico-01-sample-cache-audit.html",
+      "title": "Narcos Mexico",
+      "weeks": 3,
+      "first_week": 1,
+      "last_week": 3
+    },
+    "orville-201": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2018/docs/itemized/orville-201-sample-cache-audit.html",
+      "title": "The Orville",
+      "weeks": 3,
+      "first_week": 2,
+      "last_week": 4
+    }
+  },
+  "sources": {
+    "2019": {
+      "revision": "f7f8ae5512ad777cae71f254299f4685117ed3af",
+      "input_sha256": "d8fe5bb5f3c8752d72571909bb9a8f193eb3e26f4ec0d352c2f171ef5bdb61fa",
+      "series": 53,
+      "observations": 354
+    },
+    "2018": {
+      "revision": "49eb0b649c725e5228b3f71aa8550c9cf174e9de",
+      "input_sha256": "d2ce0e1cb4da5b7f06a839b6c0def7d0d42c958397595a3794290dc2985a62e0",
+      "snapshot": "resources/year-2019-annual-graph-from-2018.json",
+      "snapshot_sha256": "15ce424f556b6d6b6b6387d44184a2dfd2ec5f836a3b6911ee0386a33c32dfee",
+      "series": 4,
+      "observations": 13
     }
   }
 }

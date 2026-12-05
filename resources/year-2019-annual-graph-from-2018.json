@@ -1,0 +1,111 @@
+{
+  "schema": "alpha60.annual-graph-continuation/1",
+  "year": 2019,
+  "source_year": 2018,
+  "source_revision": "49eb0b649c725e5228b3f71aa8550c9cf174e9de",
+  "input_sha256": "d2ce0e1cb4da5b7f06a839b6c0def7d0d42c958397595a3794290dc2985a62e0",
+  "week_fields": [
+    "week_of_year",
+    "sample_week",
+    "downloaders"
+  ],
+  "series": {
+    "maniac-01": {
+      "title": "Maniac",
+      "audit": "docs/itemized/maniac-01-sample-cache-audit.md",
+      "weekly_product": "data/json/maniac-01-week.json",
+      "weekly_blob": "fd234ad63cfc0e2281e3c745ce5d63d03c050942",
+      "weeks": [
+        [
+          1,
+          16,
+          13410587
+        ]
+      ]
+    },
+    "marvelous-mrs-maisel-02": {
+      "title": "Marvelous Mrs. Maisel",
+      "audit": "docs/itemized/marvelous-mrs-maisel-02-sample-cache-audit.md",
+      "weekly_product": "data/json/marvelous-mrs-maisel-02-week.json",
+      "weekly_blob": "8dafb32a87f013c0c3d1606e342f8a5b29c9707d",
+      "weeks": [
+        [
+          1,
+          5,
+          5101488
+        ],
+        [
+          2,
+          6,
+          7212005
+        ],
+        [
+          3,
+          7,
+          8560341
+        ],
+        [
+          4,
+          8,
+          9358413
+        ],
+        [
+          5,
+          9,
+          10018529
+        ],
+        [
+          6,
+          10,
+          10524198
+        ]
+      ]
+    },
+    "narcos-mexico-01": {
+      "title": "Narcos Mexico",
+      "audit": "docs/itemized/narcos-mexico-01-sample-cache-audit.md",
+      "weekly_product": "data/json/narcos-mexico-01-week.json",
+      "weekly_blob": "19cd744d6405b9a7fc423504314600f5486f34a1",
+      "weeks": [
+        [
+          1,
+          8,
+          11824191
+        ],
+        [
+          2,
+          9,
+          12578490
+        ],
+        [
+          3,
+          10,
+          13247324
+        ]
+      ]
+    },
+    "orville-201": {
+      "title": "The Orville",
+      "audit": "docs/itemized/orville-201-sample-cache-audit.md",
+      "weekly_product": "data/json/orville-201-week.json",
+      "weekly_blob": "cfe6d06f6f91f19d78d3efd98ef9c74292f40964",
+      "weeks": [
+        [
+          2,
+          2,
+          898590
+        ],
+        [
+          3,
+          3,
+          1336822
+        ],
+        [
+          4,
+          4,
+          1630810
+        ]
+      ]
+    }
+  }
+}
